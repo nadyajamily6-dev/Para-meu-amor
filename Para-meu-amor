@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para o Meu Amor ❤️</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <div class="card">
+      <div class="title">PARA O MEU AMOR</div>
+      <div class="subtitle">com todo carinho do mundo 💌</div>
+      <img src="foto-casal.jpg" alt="Foto do casal" class="photo" />
+    </div>
+
+    <div class="card">
+      <div class="section-title">Coisas que amo em você</div>
+      <div class="list">
+        1. Seu sorriso<br>
+        2. Seu olhar<br>
+        3. Seu jeito comigo<br>
+        4. Seu cuidado<br>
+        5. Seu carinho<br>
+        6. Sua voz<br>
+        7. Seu apoio<br>
+        8. Seu coração<br>
+        9. Você por inteira ❤️
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">Por que eu te amo?</div>
+      <div class="why-item">💗 Porque você me faz sorrir nos dias difíceis.</div>
+      <div class="why-item">💗 Porque ao seu lado tudo fica mais leve.</div>
+      <div class="why-item">💗 Porque seu amor me traz paz.</div>
+      <div class="why-item">💗 Porque você é simplesmente incrível, do jeitinho que é.</div>
+    </div>
+
+    <div class="footer">Feito com amor ❤️</div>
+
+  </div>
+
+</body>
+</html>
